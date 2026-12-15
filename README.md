@@ -1,8 +1,8 @@
 # Dotted CSV, Least CPU
 
-![bounty](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)
-![rank](https://make.fun/badge/Auuuaa/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce-entry/rank.svg)
-![reward](https://make.fun/badge/Auuuaa/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce-entry/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/Auuuaa/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/Auuuaa/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
 
 Entry for the make.fun bounty "Fastest Nested JSON Flattener to Dotted CSV":
 flatten a JSON array of objects into one deterministic CSV table, least CPU
